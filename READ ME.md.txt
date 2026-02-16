@@ -1,0 +1,21 @@
+Overview
+My second project analyzes customer and order data using joins.
+
+
+Tools
+SQLitestudio
+
+
+Dataset
+Customers and orders tables
+
+
+Questions I answer
+Which countries generate the most revenue.
+Which customer spends the most amount.
+Average Order value per customer.
+Which Customers have no orders.
+
+
+Skills
+LEFT and INNER joins as well as group and order by among different tables.
